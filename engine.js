@@ -4,10 +4,13 @@
    loop is revealed at the end. Scroll is the camera. */
 (() => {
 "use strict";
+const SELF = document.currentScript.src;
+document.documentElement.classList.remove("no-js");
+const boot = () => {
 const D = document, H = D.documentElement;
 const RTL = H.dir === "rtl", MIR = RTL ? -1 : 1;
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const BASE = new URL(".", D.currentScript.src).href;
+const BASE = new URL(".", SELF).href;
 const T_ = JSON.parse(D.getElementById("i18n").textContent);
 const $ = (s, r = D) => r.querySelector(s), $$ = (s, r = D) => Array.from(r.querySelectorAll(s));
 const clamp = (x, a = 0, b = 1) => (x < a ? a : x > b ? b : x);
@@ -16,7 +19,6 @@ const lerp = (a, b, t) => a + (b - a) * t;
 let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; // repeatable layout
 const TAU = Math.PI * 2;
 
-H.classList.remove("no-js");
 
 /* ---------------------------------------------------------------- the loop (shared with GLSL) */
 const LH = 90, LR = 10, LZ = -10, LL = 2 * LH + 2 * Math.PI * LR;
@@ -132,6 +134,7 @@ rec.addEventListener("click", (e) => { if (e.target === rec) rec.close(); });
 let secTop = [], secH = [];
 function go(i) { scrollTo({ top: secTop[i] + (i ? secH[i] * 0.3 : 0), behavior: REDUCE ? "auto" : "smooth" }); }
 $$(".stages a").forEach((a, i) => a.addEventListener("click", (e) => { e.preventDefault(); go(i); a.blur(); }));
+cards.forEach((c, i) => c && c.addEventListener("focusin", () => { if (!c.vis) go(i); })); // tabbing into an off-stage card brings it on screen
 const MAPPTS = [[5, 8], [5, 12.5], [5, 17], [5, 22], [5, 27], [12, 39], [19, 20]];
 $(".map").addEventListener("click", (e) => {
   if (!e.detail) { $(".stages a").focus(); return; } // keyboard: open the stage list
@@ -762,4 +765,8 @@ function flyToMap() {
 }
 addEventListener("load", () => layout(false));
 D.addEventListener("visibilitychange", () => { if (AU.C) D.hidden ? AU.C.suspend() : AU.on && AU.C.resume(); });
+};
+// paint the page first (his photo is the largest element), then build the 3D world
+const start = () => requestAnimationFrame(() => setTimeout(boot, 0));
+document.readyState === "complete" ? start() : addEventListener("load", start, { once: true });
 })();

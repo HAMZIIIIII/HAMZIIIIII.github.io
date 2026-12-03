@@ -114,8 +114,8 @@ h1{font:700 clamp(36px,11vw,72px)/.98 var(--sans);letter-spacing:-.025em}
 .card{position:sticky;bottom:calc(var(--bot) + 12px);width:100%;max-width:460px;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:14px;padding:12px 14px 13px}
 /* with the engine running, cards are fixed and the engine shows the one for the current stage */
 .gl .track{position:static;display:block;padding:0}
-.gl .card{position:fixed;left:var(--pad);right:var(--pad);bottom:calc(var(--bot) + 12px);width:auto;margin:0 auto;z-index:4;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .45s,transform .45s,visibility 0s .45s}
-.gl .card.vis{opacity:1;visibility:visible;transform:none;transition:opacity .45s,transform .45s}
+.gl .card{position:fixed;left:var(--pad);right:var(--pad);bottom:calc(var(--bot) + 12px);width:auto;margin:0 auto;z-index:4;opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .45s,transform .45s}
+.gl .card.vis{opacity:1;pointer-events:auto;transform:none}
 .card h2{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
 [dir=rtl] .card h2{font:600 13px var(--sans);letter-spacing:0}
 .card p{font:600 17px/1.32 var(--sans)}
