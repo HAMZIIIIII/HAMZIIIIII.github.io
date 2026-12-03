@@ -1,0 +1,25 @@
+# Ahmed Mansour
+
+> Cairo-based builder of growth engines: sales, growth marketing and AI automation. Co-founder of OYA (Own Your Automation), which makes ClinicFlow, a WhatsApp AI receptionist for private clinics.
+
+## Key facts
+
+- Name: Ahmed Mansour (أحمد منصور). Based in Cairo, Egypt. Works remotely.
+- Role: Co-founder, Business Development & Growth at OYA (https://ownyourautomation.com), since April 2026. Owns branding, lead generation, outreach, funnels, CRM and closing.
+- Revenue: $150K+ across fresh-produce export and AI automation services in two years.
+- Built and sold an agriculture business (2020 to 2023).
+- Commercial & Digitalization Lead at Alfa Fruits, a fresh-produce exporter (2024 to 2026): built its n8n lead-generation and WhatsApp outreach system.
+- ClinicFlow in production: 19,500+ WhatsApp replies written by the AI, 4,500+ appointments handled, 4,000+ WhatsApp reminders sent, 2,000+ bookings made online or by the AI with no phone call (as published on ownyourautomation.com, December 2026).
+- Education: B.Sc. Mechatronics Engineering, Cairo University (January 2026). MBA at ESLSCA University from February 2027.
+- Skills: n8n, WhatsApp Business API, OpenAI agents, Supabase / PostgreSQL, Next.js, lead generation, cold outreach, funnels, CRM, closing. Arabic (native), English (fluent).
+- Availability: remote work now. Mandatory military service until September 2027; it is light.
+- Contact: free consultation at https://calendar.app.google/8fEotq5xAuecR6TC6 · WhatsApp +20 111 113 2291 · ahmedhamdiman2000@gmail.com
+
+## Pages
+
+- [Home, English](https://hamziiiiii.github.io/)
+- [Home, Arabic](https://hamziiiiii.github.io/ar/)
+- [ClinicFlow case study](https://hamziiiiii.github.io/work/clinicflow/)
+- [CV, PDF](https://hamziiiiii.github.io/cv/ahmed-mansour-cv.pdf)
+- [LinkedIn](https://www.linkedin.com/in/ahmedmansoour)
+- [Instagram @ahmed.buildz](https://instagram.com/ahmed.buildz)
